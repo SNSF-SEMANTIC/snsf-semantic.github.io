@@ -1,0 +1,74 @@
+/* SEMANTIC landing page.
+   Colour and type values come from the design language (SNSF-SEMANTIC/.github, design/tokens.css).
+   They are repeated here because tokens.css loads fonts from Google: this page loads nothing from outside. */
+
+@font-face {
+  font-family: "Sora";
+  src: url("fonts/sora.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-page: #F7F2EC;
+  --border: #E2D6CA;
+  --text: #2E2420;
+  --text-secondary: #5E504A;
+  --text-muted: #7A6C64;
+  --focus: #2E2420;
+  --font-sans: "Sora", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #1C1613;
+    --border: #463A35;
+    --text: #F2EAE2;
+    --text-secondary: #CDBFB4;
+    --text-muted: #A89A90;
+    --focus: #F2EAE2;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 48px 16px;
+  background: var(--bg-page);
+  color: var(--text);
+  font: 400 15px/24px var(--font-sans);
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+
+.landing { width: 100%; max-width: 640px; display: grid; gap: 32px; }
+.wordmark { display: block; width: 100%; max-width: 360px; height: auto; }
+.on-dark { display: none; }
+@media (prefers-color-scheme: dark) {
+  .on-light { display: none; }
+  .on-dark { display: block; }
+}
+
+.acronym { margin: 0; font-size: 13px; line-height: 20px; color: var(--text-muted); }
+.acronym b { color: var(--text); font-weight: 600; }
+.lead { margin: 0; font-size: 18px; line-height: 28px; color: var(--text-secondary); }
+
+.project {
+  margin: 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-secondary);
+}
+.project p { margin: 0; }
+.project p + p { margin-top: 4px; }
+
+@media (min-width: 720px) {
+  .lead { font-size: 22px; line-height: 32px; }
+}

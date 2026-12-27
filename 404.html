@@ -5,34 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found · SEMANTIC</title>
 <meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script>try { var t = localStorage.getItem('semantic-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
-<link rel="stylesheet" href="/assets/design/tokens.css">
-<link rel="stylesheet" href="/assets/design/semantic.css">
-<link rel="stylesheet" href="/assets/site.css">
-<style>
-  .nf{min-height:100vh;display:grid;place-items:center;padding:var(--space-6) var(--space-4)}
-  .nf-box{max-width:520px;display:grid;gap:var(--space-5);justify-items:start}
-  .nf-box img{height:24px;width:auto}
-  .nf .sm-tl{width:100%;grid-template-columns:96px 1fr}
-</style>
+<link rel="stylesheet" href="/assets/landing.css">
 </head>
-<body class="sm-root">
-<main class="nf">
-  <div class="nf-box">
-    <a href="/" aria-label="SEMANTIC home">
-      <img class="on-light" src="/assets/design/logo/semantic-wordmark.svg" alt="SEMANTIC">
-      <img class="on-dark" src="/assets/design/logo/semantic-wordmark-on-dark.svg" alt="SEMANTIC">
-    </a>
-    <span class="mono" style="color:var(--text-muted)">404</span>
-    <h1 class="h1">No sêma here.</h1>
-    <p class="lead">The page you are looking for does not exist or has moved.</p>
-    <div class="sm-tl" aria-hidden="true">
-      <div class="sm-tl__label"><b>This page</b>not found</div>
-      <div class="sm-tl__track"><span class="sm-tl__bar sm-tl__bar--rejected" style="left:30%;width:40%"></span></div>
-    </div>
-    <a class="sm-btn sm-btn--primary" href="/" style="text-decoration:none">Back to the home page</a>
-  </div>
+<body>
+<main class="landing">
+  <a href="/" aria-label="SEMANTIC home">
+    <img class="wordmark on-light" src="/assets/design/logo/semantic-wordmark.svg" alt="SEMANTIC" width="240" height="35" style="max-width:240px">
+    <img class="wordmark on-dark" src="/assets/design/logo/semantic-wordmark-on-dark.svg" alt="SEMANTIC" width="240" height="35" style="max-width:240px">
+  </a>
+  <p class="lead">This page does not exist. <a href="/">Go to the home page</a>.</p>
 </main>
 </body>
 </html>
