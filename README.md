@@ -21,7 +21,7 @@ python -m http.server 8000
 
 ## The full website
 
-The first version of the website (approach, architecture, research, partners, team, news) is kept, not served, on the branch `full-site` and in the history (commit `65af8e5`). It comes back only by a decision of the coordinator.
+The first version of the website (approach, architecture, research, partners, team, news) is not served. It is kept in the history of this repository (commit `65af8e5`); the coordinator's PC also has it on a local branch, which is not on GitHub. It comes back only by a decision of the coordinator.
 
 ## Rules
 
